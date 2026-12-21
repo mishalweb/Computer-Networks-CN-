@@ -43,23 +43,14 @@ If every ping times out, check PC0's FastEthernet0 address first. If it shows 0.
 
 ## Device checks
 
-<details>
-<summary>Switch0 — access VLANs and both trunks</summary>
+### Switch0 — access VLANs and both trunks
 
 ![Switch0 VLAN membership and forwarding trunks](screenshots/switch0.png)
 
-</details>
-
-<details>
-<summary>Switch1 — access VLANs and uplink</summary>
+### Switch1 — access VLANs and uplink
 
 ![Switch1 VLAN membership and Fa0/1 trunk](screenshots/switch1.png)
 
-</details>
-
-<details>
-<summary>Router0 — physical interface and three subinterfaces</summary>
+### Router0 — physical interface and three subinterfaces
 
 ![Router0 interface addresses and up/up status](screenshots/router0.png)
-
-</details>
